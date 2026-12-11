@@ -1,0 +1,432 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Arisha | Portfolio</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --lavender:#eeeaf7;
+    --pink:#e8d7df;
+    --rose:#bd8588;
+    --dark:#393341;
+    --white:#ffffff;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--lavender);
+    color:var(--dark);
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 8%;
+    background:rgba(255,255,255,.65);
+    position:sticky;
+    top:0;
+    z-index:100;
+    backdrop-filter:blur(12px);
+}
+
+.logo{
+    font-size:23px;
+    font-weight:700;
+    color:var(--rose);
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--dark);
+    margin-left:22px;
+    font-size:13px;
+}
+
+nav a:hover{
+    color:var(--rose);
+}
+
+section{
+    padding:85px 10%;
+}
+
+.hero{
+    min-height:85vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero-text{
+    max-width:750px;
+}
+
+.hero h1{
+    font-size:55px;
+    font-weight:500;
+    line-height:1.3;
+}
+
+.hero h1 span{
+    color:var(--rose);
+}
+
+.hero p{
+    margin:15px 0 25px;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    background:var(--dark);
+    color:white;
+    padding:13px 25px;
+    text-decoration:none;
+    margin:8px 8px 8px 0;
+    transition:.3s;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:var(--rose);
+    transform:translateY(-4px);
+}
+
+.social a{
+    color:var(--dark);
+    margin:10px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.heading{
+    text-align:center;
+    font-size:34px;
+    margin-bottom:40px;
+}
+
+.heading span{
+    color:var(--rose);
+}
+
+.about{
+    background:var(--white);
+    text-align:center;
+}
+
+.about p{
+    max-width:750px;
+    margin:auto;
+    line-height:2;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:28px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.06);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:var(--rose);
+    margin-bottom:12px;
+}
+
+.card p{
+    line-height:1.8;
+    font-size:14px;
+}
+
+.skills{
+    background:var(--pink);
+}
+
+.skill{
+    display:inline-block;
+    padding:15px 25px;
+    margin:10px;
+    background:white;
+    border-radius:30px;
+    font-weight:500;
+}
+
+.cert{
+    text-align:center;
+    background:white;
+}
+
+.cert .card{
+    max-width:600px;
+    margin:auto;
+}
+
+.contact{
+    background:var(--pink);
+    text-align:center;
+}
+
+.contact p{
+    margin:15px;
+}
+
+.contact a{
+    color:var(--dark);
+    text-decoration:none;
+}
+
+footer{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:13px;
+}
+
+@media(max-width:750px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:12px;
+    }
+
+    nav a{
+        margin:0;
+        font-size:11px;
+    }
+
+    .hero{
+        min-height:75vh;
+        padding-top:60px;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    section{
+        padding:65px 7%;
+    }
+}
+</style></head><body><!-- HEADER --><header><div class="logo">Arisha.</div>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+</header><!-- HOME --><section class="hero" id="home"><div class="hero-text">
+
+    <h1>Hello, I'm <span>Arisha.</span></h1>
+
+    <p>B.Tech CSE Student | Java Programmer | Web Developer</p>
+
+    <div class="social">
+
+        <a href="https://github.com/arisha4298-arch" target="_blank">GitHub</a>
+
+        <a href="https://www.linkedin.com/in/arisha-pasha-91a9593b6" target="_blank">LinkedIn</a>
+
+    </div>
+
+    <br>
+
+    <a href="#projects" class="btn">See My Projects →</a>
+
+    <a href="#contact" class="btn">Contact Me</a>
+
+</div>
+
+</section><!-- ABOUT --><section class="about" id="about"><h2 class="heading">About <span>Me</span></h2>
+
+<p>
+    I am Arisha, a B.Tech Computer Science and Engineering student
+    at Moradabad Institute of Technology.
+
+    I am interested in Java programming and Web Development.
+    I enjoy creating websites and working on academic projects
+    that help me improve my technical knowledge and practical skills.
+</p>
+
+</section><!-- EDUCATION --><section id="education"><h2 class="heading">My <span>Education</span></h2>
+
+<div class="cards">
+
+    <div class="card">
+
+        <h3>B.Tech – Computer Science</h3>
+
+        <p>Moradabad Institute of Technology</p>
+
+        <p>Dr. A.P.J. Abdul Kalam Technical University</p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Intermediate (12th)</h3>
+
+        <p>National Modern Inter College, Moradabad</p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>High School (10th)</h3>
+
+        <p>National Modern Inter College, Moradabad</p>
+
+    </div>
+
+</div>
+
+</section><!-- SKILLS --><section class="skills" id="skills"><h2 class="heading">Technical <span>Skills</span></h2>
+
+<div style="text-align:center;">
+
+    <div class="skill">Java Programming</div>
+
+    <div class="skill">Web Development</div>
+
+</div>
+
+</section><!-- PROJECTS --><section id="projects"><h2 class="heading">My <span>Projects</span></h2>
+
+<div class="cards">
+
+    <div class="card">
+
+        <h3>Student Hub</h3>
+
+        <p>
+            A Student Life Planner with To-Do List,
+            Expense Tracker and Study Timetable.
+        </p>
+
+        <p><b>Technology:</b> HTML, CSS, JavaScript</p>
+
+        <br>
+
+        <a class="btn"
+        href="https://github.com/arisha4298-arch/STUDENT-HUB"
+        target="_blank">
+            View Project
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Smart Library Management System</h3>
+
+        <p>
+            An academic project designed to manage
+            books, students and library records.
+        </p>
+
+        <p><b>Technology:</b> Python, Tkinter, SQLite</p>
+
+        <br>
+
+        <a class="btn"
+        href="https://github.com/arisha4298-arch/arisha_library"
+        target="_blank">
+            View Project
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Automatic Water Tap</h3>
+
+        <p>
+            An academic project based on automatic
+            water control using a sensor.
+        </p>
+
+        <p><b>Technology:</b> C++</p>
+
+    </div>
+
+</div>
+
+</section><!-- CERTIFICATES --><section class="cert" id="certificates"><h2 class="heading">My <span>Certification</span></h2>
+
+<div class="card">
+
+    <h3>Python Essentials 1</h3>
+
+    <p>Cisco Networking Academy</p>
+
+    <p>Offered through Moradabad Institute of Technology</p>
+
+    <p>Completion Date: 18 August 2026</p>
+
+</div>
+
+</section><!-- CONTACT --><section class="contact" id="contact"><h2 class="heading">Contact <span>Me</span></h2>
+
+<p>
+    Email:
+    <a href="mailto:Arisha4298@gmail.com">
+        Arisha4298@gmail.com
+    </a>
+</p>
+
+<p>
+    Phone:
+    <a href="tel:9520950944">
+        95209 50944
+    </a>
+</p>
+
+<p>
+    GitHub:
+    <a href="https://github.com/arisha4298-arch" target="_blank">
+        Visit GitHub
+    </a>
+</p>
+
+<p>
+    LinkedIn:
+    <a href="https://www.linkedin.com/in/arisha-pasha-91a9593b6" target="_blank">
+        Visit LinkedIn
+    </a>
+</p>
+
+</section><!-- FOOTER --><footer><p>© 2026 Arisha | All Rights Reserved</p>
+
+</footer></body>
+</html>
